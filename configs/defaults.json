@@ -1,0 +1,22 @@
+{
+  "processing": {
+    "sample_rate": 16000,
+    "channels": 1,
+    "dtype": "pcm16",
+    "target_format": "wav",
+    "ffmpeg_binary": "ffmpeg"
+  },
+  "voice_profile": {
+    "quality_threshold": 42,
+    "min_duration_sec": 5
+  },
+  "tts": {
+    "default_engine": "pyttsx3",
+    "default_rate": 170,
+    "default_volume": 0.9
+  },
+  "api": {
+    "host": "127.0.0.1",
+    "port": 7860
+  }
+}
